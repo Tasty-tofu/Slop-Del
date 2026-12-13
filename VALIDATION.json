@@ -1,0 +1,15 @@
+{
+  "version": "1.2",
+  "test_groups_passed": 9,
+  "positive_cases": 46,
+  "negative_cases": 20,
+  "unique_positive_cases": 45,
+  "standalone_prompt_bytes": 7667,
+  "gate_identity": "PASS",
+  "metadata_and_reference_paths": "PASS",
+  "license_source_match": "PASS",
+  "installer_cache_reinstall_and_conflicts": "PASS",
+  "live_agent_execution": "NOT TESTED",
+  "real_product_quality": "NOT TESTED",
+  "windows_installation": "NOT TESTED"
+}
